@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy – Zoneer</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;800&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+    <style>
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #0a0a0f;
+            --surface: #13131a;
+            --accent: #7c5cfc;
+            --accent2: #c084fc;
+            --text: #f0f0f5;
+            --muted: #8888aa;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'DM Sans', sans-serif;
+            min-height: 100vh;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: -200px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 700px;
+            height: 700px;
+            background: radial-gradient(circle, rgba(124, 92, 252, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 20px 48px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 10;
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .logo {
+            font-family: 'Syne', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            background: linear-gradient(135deg, #fff 0%, var(--accent2) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-decoration: none;
+        }
+
+        nav a.back {
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+
+        nav a.back:hover {
+            color: var(--text);
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 140px 24px 80px;
+        }
+
+        .page-label {
+            display: inline-block;
+            background: rgba(124, 92, 252, 0.15);
+            border: 1px solid rgba(124, 92, 252, 0.3);
+            color: var(--accent2);
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 999px;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            font-family: 'Syne', sans-serif;
+            font-weight: 800;
+            font-size: 2.8rem;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+        }
+
+        .updated {
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-bottom: 48px;
+        }
+
+        .section {
+            margin-bottom: 48px;
+        }
+
+        h2 {
+            font-family: 'Syne', sans-serif;
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin-bottom: 14px;
+            color: var(--text);
+        }
+
+        p,
+        li {
+            color: var(--muted);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-top: 8px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+            margin: 40px 0;
+        }
+
+        a {
+            color: var(--accent2);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            padding: 40px 24px;
+            color: var(--muted);
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">Zoneer</a>
+        <a href="index.html" class="back">← Back to Home</a>
+    </nav>
+
+    <div class="container">
+        <div class="page-label">Legal</div>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: March 18, 2026</p>
+
+        <div class="section">
+            <h2>1. Introduction</h2>
+            <p>Welcome to Zoneer. We are committed to protecting your personal information and your right to privacy.
+                This Privacy Policy explains how we collect, use, and safeguard your information when you use our
+                application.</p>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="section">
+            <h2>2. Information We Collect</h2>
+            <p>When you use Zoneer, we may collect the following information:</p>
+            <ul>
+                <li>Your name and email address (via Google Sign-In)</li>
+                <li>Profile picture from your Google account</li>
+                <li>Usage data and app activity</li>
+                <li>Device information and identifiers</li>
+            </ul>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="section">
+            <h2>3. How We Use Your Information</h2>
+            <p>We use the information we collect to:</p>
+            <ul>
+                <li>Create and manage your account</li>
+                <li>Provide and improve our services</li>
+                <li>Communicate with you about updates</li>
+                <li>Ensure the security of our app</li>
+            </ul>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="section">
+            <h2>4. Google Sign-In</h2>
+            <p>Zoneer uses Google OAuth for authentication. When you sign in with Google, we receive your basic profile
+                information (name, email, profile photo) as authorized by you. We do not receive your Google password or
+                access to other Google services without explicit permission.</p>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="section">
+            <h2>5. Data Sharing</h2>
+            <p>We do not sell, trade, or rent your personal information to third parties. We may share data with trusted
+                service providers who assist in operating our app, subject to confidentiality agreements.</p>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="section">
+            <h2>6. Data Security</h2>
+            <p>We implement industry-standard security measures to protect your personal information. However, no method
+                of transmission over the internet is 100% secure.</p>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="section">
+            <h2>7. Your Rights</h2>
+            <p>You have the right to access, update, or delete your personal information at any time. To exercise these
+                rights, please contact us.</p>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="section">
+            <h2>8. Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy, please contact us at: <a
+                    href="mailto:lyming4999@gmail.com">lyming4999@gmail.com</a></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Zoneer. All rights reserved. &nbsp;|&nbsp; <a href="index.html">Home</a></p>
+    </footer>
+
+</body>
+
+</html>
